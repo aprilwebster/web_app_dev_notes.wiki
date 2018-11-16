@@ -81,3 +81,4 @@ spec:
             cpu: 100m
             memory: 256Mi
 ```
+https://github.com/RisingStack/kubernetes-nodejs-example/blob/master/kubernetes/deployment.yaml
