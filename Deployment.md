@@ -1,6 +1,6 @@
-### Deployment Files
+# Deployment Files
 
-### Defining Environment Variables inside your Pod
+## Defining Environment Variables for your Pod
 If you want to set values from your ConfigMap directly as env vars inside your pod use the following format
 
 ```
@@ -12,6 +12,19 @@ env:
         key: <key-of-your-value>
 ```
 
+### Viewing env vars in pod
+To see what variables are available in your Pod and confirm they have been specified correctly, use:
+1. Open a shell into the Pod 
+```
+# Get the name of the pod you want to access
+$ kubectl get pods  # locate your pod and copy its <pod_name>
+
+# Open a shell into the Pod
+$ kubectl exec <pod_name> /bin/bash -it
+
+# Once in the pod, at command line use:
+`printenv`
+```
 
 ### Sample `deployment.yaml` files
 ```
