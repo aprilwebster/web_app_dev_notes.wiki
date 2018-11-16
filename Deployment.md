@@ -84,3 +84,42 @@ spec:
             memory: 256Mi
 ```
 https://github.com/RisingStack/kubernetes-nodejs-example/blob/master/kubernetes/deployment.yaml
+
+
+```
+Simply create a ConfigMap like this:
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: test-pd-plus-cfgmap
+data:
+  file-from-cfgmap: file data
+And then create a pod like this:
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: test-pd-plus-cfgmap
+spec:
+  containers:
+  - image: ubuntu
+    name: bash
+    stdin: true
+    stdinOnce: true
+    tty: true
+    volumeMounts:
+    - mountPath: /mnt
+      name: pd
+    - mountPath: /mnt/file-from-cfgmap
+      name: cfgmap
+      subPath: file-from-cfgmap
+  volumes:
+  - name: pd
+    gcePersistentDisk:
+      pdName: testdisk
+  - name: cfgmap
+    configMap:
+      name: test-pd-plus-cfgmap
+```
+https://stackoverflow.com/questions/33415913/whats-the-best-way-to-share-mount-one-file-into-a-pod
