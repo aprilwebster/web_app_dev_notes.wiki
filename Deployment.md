@@ -123,3 +123,5 @@ spec:
       name: test-pd-plus-cfgmap
 ```
 https://stackoverflow.com/questions/33415913/whats-the-best-way-to-share-mount-one-file-into-a-pod
+
+https://github.com/IBM/deploy-react-kubernetes/blob/master/deployment.yaml
