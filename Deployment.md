@@ -1,5 +1,18 @@
 ### Deployment Files
 
+### Defining Environment Variables inside your Pod
+If you want to set values from your ConfigMap directly as env vars inside your pod use the following format
+
+```
+env:
+  - name: MY_ENV_VAR
+    valueFrom:
+      configMapKeyRef:
+        name: <your-configmap-name>
+        key: <key-of-your-value>
+
+
+### Sample `deployment.yaml` files
 ```
 apiVersion: extensions/v1beta1
 kind: Deployment
