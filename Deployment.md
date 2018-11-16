@@ -14,7 +14,7 @@ env:
 
 ### Viewing env vars in pod
 To see what variables are available in your Pod and confirm they have been specified correctly, use:
-1. Open a shell into the Pod 
+
 ```
 # Get the name of the pod you want to access
 $ kubectl get pods  # locate your pod and copy its <pod_name>
