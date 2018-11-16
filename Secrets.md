@@ -23,3 +23,4 @@ spec:
             key: password
   restartPolicy: Never
 ```
+https://stackoverflow.com/questions/51321797/use-kubernetes-secrets-in-nodejs-application
