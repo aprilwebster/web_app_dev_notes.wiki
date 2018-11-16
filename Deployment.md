@@ -10,6 +10,7 @@ env:
       configMapKeyRef:
         name: <your-configmap-name>
         key: <key-of-your-value>
+```
 
 
 ### Sample `deployment.yaml` files
