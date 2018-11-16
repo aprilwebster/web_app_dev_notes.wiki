@@ -16,5 +16,9 @@ Selections let you search/filter resources by labels. Following on from the prev
 Service
 A service defines a set of pods (typically selected by a “selector”) and a means by which to access them, such as single stable IP address and corresponding DNS name.
 
+### Port Forwarding
 
-
+```
+kubectl port-forward <pod name> <local machine port>:<pod container port>
+```
+https://www.assistanz.com/steps-to-create-port-forwarding-in-kubernetes/
